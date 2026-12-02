@@ -1,1 +1,4 @@
 /* css styles */
+body.about-page main p {
+  text-align: justify;
+}

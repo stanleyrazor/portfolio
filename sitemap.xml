@@ -1,63 +1,43 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://stanleyrazor.github.io/portfolio/unfinished/care-seeking/index.html</loc>
-    <lastmod>2025-01-16T10:41:02.823Z</lastmod>
-  </url>
-  <url>
-    <loc>https://stanleyrazor.github.io/portfolio/unfinished/stepwise-stability/index.html</loc>
-    <lastmod>2025-01-16T10:40:36.259Z</lastmod>
-  </url>
-  <url>
-    <loc>https://stanleyrazor.github.io/portfolio/index.html</loc>
-    <lastmod>2025-01-16T10:40:32.593Z</lastmod>
+    <loc>https://stanleyrazor.github.io/portfolio/projects.html</loc>
+    <lastmod>2026-12-02T05:09:22.695Z</lastmod>
   </url>
   <url>
     <loc>https://stanleyrazor.github.io/portfolio/posts/sae-methods-comparison/index.html</loc>
-    <lastmod>2025-01-16T10:40:29.505Z</lastmod>
+    <lastmod>2025-01-16T10:37:57.623Z</lastmod>
   </url>
   <url>
     <loc>https://stanleyrazor.github.io/portfolio/posts/hgam-inla/index.html</loc>
-    <lastmod>2025-01-16T10:40:26.960Z</lastmod>
-  </url>
-  <url>
-    <loc>https://stanleyrazor.github.io/portfolio/posts/benchmarking-sae/index.html</loc>
-    <lastmod>2025-01-16T10:40:23.036Z</lastmod>
-  </url>
-  <url>
-    <loc>https://stanleyrazor.github.io/portfolio/posts/target-return-portfolio/index.html</loc>
-    <lastmod>2025-01-16T10:40:19.735Z</lastmod>
-  </url>
-  <url>
-    <loc>https://stanleyrazor.github.io/portfolio/posts/high-dimensional-data/index.html</loc>
-    <lastmod>2025-01-16T10:40:16.212Z</lastmod>
+    <lastmod>2025-01-16T10:37:36.732Z</lastmod>
   </url>
   <url>
     <loc>https://stanleyrazor.github.io/portfolio/posts/cov-mat-estimation-tangency-ports/index.html</loc>
-    <lastmod>2025-01-16T10:40:18.577Z</lastmod>
+    <lastmod>2025-01-16T10:37:13.069Z</lastmod>
   </url>
   <url>
-    <loc>https://stanleyrazor.github.io/portfolio/posts/claims-modelling/index.html</loc>
-    <lastmod>2025-01-16T10:40:21.995Z</lastmod>
-  </url>
-  <url>
-    <loc>https://stanleyrazor.github.io/portfolio/posts/gamlss-blog/index.html</loc>
-    <lastmod>2025-01-16T10:40:25.427Z</lastmod>
-  </url>
-  <url>
-    <loc>https://stanleyrazor.github.io/portfolio/posts/glms-scratch/index.html</loc>
-    <lastmod>2025-01-16T10:40:28.254Z</lastmod>
-  </url>
-  <url>
-    <loc>https://stanleyrazor.github.io/portfolio/projects.html</loc>
-    <lastmod>2025-01-16T10:40:32.188Z</lastmod>
+    <loc>https://stanleyrazor.github.io/portfolio/index.html</loc>
+    <lastmod>2026-12-02T05:07:44.527Z</lastmod>
   </url>
   <url>
     <loc>https://stanleyrazor.github.io/portfolio/about.html</loc>
-    <lastmod>2025-01-16T10:40:32.988Z</lastmod>
+    <lastmod>2026-12-02T05:08:48.053Z</lastmod>
   </url>
   <url>
-    <loc>https://stanleyrazor.github.io/portfolio/unfinished/DiD UHC Pilot/index.html</loc>
-    <lastmod>2025-01-16T10:40:44.899Z</lastmod>
+    <loc>https://stanleyrazor.github.io/portfolio/posts/benchmarking-sae/index.html</loc>
+    <lastmod>2025-02-10T05:38:55.633Z</lastmod>
+  </url>
+  <url>
+    <loc>https://stanleyrazor.github.io/portfolio/posts/glms-scratch/index.html</loc>
+    <lastmod>2025-01-16T10:37:26.384Z</lastmod>
+  </url>
+  <url>
+    <loc>https://stanleyrazor.github.io/portfolio/posts/high-dimensional-data/index.html</loc>
+    <lastmod>2025-01-16T10:37:46.647Z</lastmod>
+  </url>
+  <url>
+    <loc>https://stanleyrazor.github.io/portfolio/posts/target-return-portfolio/index.html</loc>
+    <lastmod>2025-01-16T10:38:07.390Z</lastmod>
   </url>
 </urlset>
