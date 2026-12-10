@@ -2046,7 +2046,7 @@ loaded via a namespace (and not attached):
   });
   </script><div class="modal fade" id="quarto-embedded-source-code-modal" tabindex="-1" aria-labelledby="quarto-embedded-source-code-modal-label" aria-hidden="true"><div class="modal-dialog modal-dialog-scrollable"><div class="modal-content"><div class="modal-header"><h5 class="modal-title" id="quarto-embedded-source-code-modal-label">Source Code</h5><button class="btn-close" data-bs-dismiss="modal"></button></div><div class="modal-body"><div class="">
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb27" data-shortcodes="false"><pre class="sourceCode markdown code-with-copy"><code class="sourceCode markdown"><span id="cb27-1"><a href="#cb27-1" aria-hidden="true" tabindex="-1"></a><span class="co">---</span></span>
-<span id="cb27-2"><a href="#cb27-2" aria-hidden="true" tabindex="-1"></a><span class="an">title:</span><span class="co"> "The naive-bayes classifier, and other (not-so)-naive-bayes classifiers"</span></span>
+<span id="cb27-2"><a href="#cb27-2" aria-hidden="true" tabindex="-1"></a><span class="an">title:</span><span class="co"> "The naive-bayes classifier, and other (not-so-naive)-bayes classifiers"</span></span>
 <span id="cb27-3"><a href="#cb27-3" aria-hidden="true" tabindex="-1"></a><span class="an">author:</span><span class="co"> "Stanley Sayianka"</span></span>
 <span id="cb27-4"><a href="#cb27-4" aria-hidden="true" tabindex="-1"></a><span class="an">format:</span></span>
 <span id="cb27-5"><a href="#cb27-5" aria-hidden="true" tabindex="-1"></a><span class="co">  html:</span></span>
@@ -3295,11 +3295,11 @@ loaded via a namespace (and not attached):
 <span id="cb27-1282"><a href="#cb27-1282" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb27-1283"><a href="#cb27-1283" aria-hidden="true" tabindex="-1"></a><span class="fu"># Conclusion</span></span>
 <span id="cb27-1284"><a href="#cb27-1284" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb27-1285"><a href="#cb27-1285" aria-hidden="true" tabindex="-1"></a>In this article, we have analyzed the CRASH2 data, and used it to learn more about the inner workings of the NB classifier. We have also extended it in several ways: incorporating alternative marginal distributions, doing away with the conditional independence assumption, modelling the joint structure separately marginal distributions, explainability in the context of the NB classifier using PDP plots, and uncertainty quantification for the NB classifier. </span>
+<span id="cb27-1285"><a href="#cb27-1285" aria-hidden="true" tabindex="-1"></a>In this article, we have analyzed the CRASH2 data, and used it to learn more about the inner workings of the NB classifier. We have also extended it in several ways: incorporating alternative marginal distributions, doing away with the conditional independence assumption, modelling the joint structure separately marginal distributions, explainability in the context of the NB classifier using PDP plots, and uncertainty quantification for the NB classifier.</span>
 <span id="cb27-1286"><a href="#cb27-1286" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb27-1287"><a href="#cb27-1287" aria-hidden="true" tabindex="-1"></a>The NB classifier has turned out to be quite a flexible classifier, able to be extended, and improved upon. Although in our dataset, due to the very little information about joint dependence among the features employed, the simple NB classifier has performed on par with the extensions we have considered in this article. That is a good lesson: to critically evaluate any additional model complexity and its impact on performance, and favour parsimonious models (Simple but not any simpler).</span>
 <span id="cb27-1288"><a href="#cb27-1288" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb27-1289"><a href="#cb27-1289" aria-hidden="true" tabindex="-1"></a>The epidemiological conclusions specific to this study are largely in agreement with Perel et al. (regarding effects of some features on the outcome), although we did not strictly include the same features they did. </span>
+<span id="cb27-1289"><a href="#cb27-1289" aria-hidden="true" tabindex="-1"></a>The epidemiological conclusions specific to this study are largely in agreement with Perel et al. (regarding effects of some features on the outcome), although we did not strictly include the same features they did.</span>
 <span id="cb27-1290"><a href="#cb27-1290" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb27-1291"><a href="#cb27-1291" aria-hidden="true" tabindex="-1"></a><span class="fu"># References</span></span>
 <span id="cb27-1292"><a href="#cb27-1292" aria-hidden="true" tabindex="-1"></a></span>
@@ -3317,50 +3317,37 @@ loaded via a namespace (and not attached):
 <span id="cb27-1304"><a href="#cb27-1304" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb27-1305"><a href="#cb27-1305" aria-hidden="true" tabindex="-1"></a>Kuhn, M. (2008). Building Predictive Models in R Using the caret Package. Journal of Statistical Software, 28(5), 1–26. https://doi.org/10.18637/jss.v028.i05</span>
 <span id="cb27-1306"><a href="#cb27-1306" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb27-1307"><a href="#cb27-1307" aria-hidden="true" tabindex="-1"></a>Gabry J, Češnovar R, Johnson A, Bronder S (2024). _cmdstanr: R Interface to</span>
-<span id="cb27-1308"><a href="#cb27-1308" aria-hidden="true" tabindex="-1"></a>  'CmdStan'_. R package version 0.8.0, <span class="ot">&lt;https://mc-stan.org/cmdstanr/&gt;</span>.</span>
-<span id="cb27-1309"><a href="#cb27-1309" aria-hidden="true" tabindex="-1"></a>  </span>
-<span id="cb27-1310"><a href="#cb27-1310" aria-hidden="true" tabindex="-1"></a>Genz A, Bretz F (2009). _Computation of Multivariate Normal and t</span>
-<span id="cb27-1311"><a href="#cb27-1311" aria-hidden="true" tabindex="-1"></a>  Probabilities_, series Lecture Notes in Statistics. Springer-Verlag,</span>
-<span id="cb27-1312"><a href="#cb27-1312" aria-hidden="true" tabindex="-1"></a>  Heidelberg. ISBN 978-3-642-01688-2.</span>
-<span id="cb27-1313"><a href="#cb27-1313" aria-hidden="true" tabindex="-1"></a>  </span>
-<span id="cb27-1314"><a href="#cb27-1314" aria-hidden="true" tabindex="-1"></a>Harrell Jr F (2026). *Hmisc: Harrell Miscellaneous*. doi:10.32614/CRAN.package.Hmisc <span class="ot">&lt;https://doi.org/10.32614/CRAN.package.Hmisc&gt;</span>, R package version 5.2-6, <span class="ot">&lt;https://CRAN.R-project.org/package=Hmisc&gt;</span>.</span>
-<span id="cb27-1315"><a href="#cb27-1315" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb27-1316"><a href="#cb27-1316" aria-hidden="true" tabindex="-1"></a>Kassambara A (2023). *ggcorrplot: Visualization of a Correlation Matrix using 'ggplot2'*. doi:10.32614/CRAN.package.ggcorrplot <span class="ot">&lt;https://doi.org/10.32614/CRAN.package.ggcorrplot&gt;</span>, R package version 0.1.4.1, <span class="ot">&lt;https://CRAN.R-project.org/package=ggcorrplot&gt;</span>.</span>
-<span id="cb27-1317"><a href="#cb27-1317" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb27-1318"><a href="#cb27-1318" aria-hidden="true" tabindex="-1"></a>Kuhn, M. (2008). Building Predictive Models in R Using the caret Package.</span>
-<span id="cb27-1319"><a href="#cb27-1319" aria-hidden="true" tabindex="-1"></a>  Journal of Statistical Software, 28(5), 1–26.</span>
-<span id="cb27-1320"><a href="#cb27-1320" aria-hidden="true" tabindex="-1"></a>  https://doi.org/10.18637/jss.v028.i05</span>
-<span id="cb27-1321"><a href="#cb27-1321" aria-hidden="true" tabindex="-1"></a>  </span>
-<span id="cb27-1322"><a href="#cb27-1322" aria-hidden="true" tabindex="-1"></a>Meyer D, Dimitriadou E, Hornik K, Weingessel A, Leisch F (2025). *e1071: Misc Functions of the Department of Statistics, Probability Theory Group (Formerly: E1071), TU Wien*. doi:10.32614/CRAN.package.e1071 <span class="ot">&lt;https://doi.org/10.32614/CRAN.package.e1071&gt;</span>, R package version 1.7-17, <span class="ot">&lt;https://CRAN.R-project.org/package=e1071&gt;</span>.</span>
-<span id="cb27-1323"><a href="#cb27-1323" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb27-1324"><a href="#cb27-1324" aria-hidden="true" tabindex="-1"></a>Nagler T, Vatter T (2026). *rvinecopulib: High Performance Algorithms for Vine Copula Modeling*. doi:10.32614/CRAN.package.rvinecopulib <span class="ot">&lt;https://doi.org/10.32614/CRAN.package.rvinecopulib&gt;</span>, R package version 1.0.0.1.0, <span class="ot">&lt;https://CRAN.R-project.org/package=rvinecopulib&gt;</span>.</span>
-<span id="cb27-1325"><a href="#cb27-1325" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb27-1326"><a href="#cb27-1326" aria-hidden="true" tabindex="-1"></a>Pedersen T (2025). _patchwork: The Composer of Plots_.</span>
-<span id="cb27-1327"><a href="#cb27-1327" aria-hidden="true" tabindex="-1"></a>  doi:10.32614/CRAN.package.patchwork</span>
-<span id="cb27-1328"><a href="#cb27-1328" aria-hidden="true" tabindex="-1"></a>  <span class="ot">&lt;https://doi.org/10.32614/CRAN.package.patchwork&gt;</span>, R package version 1.3.2,</span>
-<span id="cb27-1329"><a href="#cb27-1329" aria-hidden="true" tabindex="-1"></a>  <span class="ot">&lt;https://CRAN.R-project.org/package=patchwork&gt;</span>.</span>
-<span id="cb27-1330"><a href="#cb27-1330" aria-hidden="true" tabindex="-1"></a>  </span>
-<span id="cb27-1331"><a href="#cb27-1331" aria-hidden="true" tabindex="-1"></a>Rigby R.A. and Stasinopoulos D.M. (2005). Generalized additive models for location, scale and shape,(with discussion), Appl. Statist., 54, part 3, pp 507-554.</span>
+<span id="cb27-1307"><a href="#cb27-1307" aria-hidden="true" tabindex="-1"></a>Gabry J, Češnovar R, Johnson A, Bronder S (2024). *cmdstanr: R Interface to 'CmdStan'*. R package version 0.8.0, <span class="ot">&lt;https://mc-stan.org/cmdstanr/&gt;</span>.</span>
+<span id="cb27-1308"><a href="#cb27-1308" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb27-1309"><a href="#cb27-1309" aria-hidden="true" tabindex="-1"></a>Genz A, Bretz F (2009). *Computation of Multivariate Normal and t Probabilities*, series Lecture Notes in Statistics. Springer-Verlag, Heidelberg. ISBN 978-3-642-01688-2.</span>
+<span id="cb27-1310"><a href="#cb27-1310" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb27-1311"><a href="#cb27-1311" aria-hidden="true" tabindex="-1"></a>Harrell Jr F (2026). *Hmisc: Harrell Miscellaneous*. doi:10.32614/CRAN.package.Hmisc <span class="ot">&lt;https://doi.org/10.32614/CRAN.package.Hmisc&gt;</span>, R package version 5.2-6, <span class="ot">&lt;https://CRAN.R-project.org/package=Hmisc&gt;</span>.</span>
+<span id="cb27-1312"><a href="#cb27-1312" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb27-1313"><a href="#cb27-1313" aria-hidden="true" tabindex="-1"></a>Kassambara A (2023). *ggcorrplot: Visualization of a Correlation Matrix using 'ggplot2'*. doi:10.32614/CRAN.package.ggcorrplot <span class="ot">&lt;https://doi.org/10.32614/CRAN.package.ggcorrplot&gt;</span>, R package version 0.1.4.1, <span class="ot">&lt;https://CRAN.R-project.org/package=ggcorrplot&gt;</span>.</span>
+<span id="cb27-1314"><a href="#cb27-1314" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb27-1315"><a href="#cb27-1315" aria-hidden="true" tabindex="-1"></a>Kuhn, M. (2008). Building Predictive Models in R Using the caret Package. Journal of Statistical Software, 28(5), 1–26. https://doi.org/10.18637/jss.v028.i05</span>
+<span id="cb27-1316"><a href="#cb27-1316" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb27-1317"><a href="#cb27-1317" aria-hidden="true" tabindex="-1"></a>Meyer D, Dimitriadou E, Hornik K, Weingessel A, Leisch F (2025). *e1071: Misc Functions of the Department of Statistics, Probability Theory Group (Formerly: E1071), TU Wien*. doi:10.32614/CRAN.package.e1071 <span class="ot">&lt;https://doi.org/10.32614/CRAN.package.e1071&gt;</span>, R package version 1.7-17, <span class="ot">&lt;https://CRAN.R-project.org/package=e1071&gt;</span>.</span>
+<span id="cb27-1318"><a href="#cb27-1318" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb27-1319"><a href="#cb27-1319" aria-hidden="true" tabindex="-1"></a>Nagler T, Vatter T (2026). *rvinecopulib: High Performance Algorithms for Vine Copula Modeling*. doi:10.32614/CRAN.package.rvinecopulib <span class="ot">&lt;https://doi.org/10.32614/CRAN.package.rvinecopulib&gt;</span>, R package version 1.0.0.1.0, <span class="ot">&lt;https://CRAN.R-project.org/package=rvinecopulib&gt;</span>.</span>
+<span id="cb27-1320"><a href="#cb27-1320" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb27-1321"><a href="#cb27-1321" aria-hidden="true" tabindex="-1"></a>Pedersen T (2025). *patchwork: The Composer of Plots*. doi:10.32614/CRAN.package.patchwork <span class="ot">&lt;https://doi.org/10.32614/CRAN.package.patchwork&gt;</span>, R package version 1.3.2, <span class="ot">&lt;https://CRAN.R-project.org/package=patchwork&gt;</span>.</span>
+<span id="cb27-1322"><a href="#cb27-1322" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb27-1323"><a href="#cb27-1323" aria-hidden="true" tabindex="-1"></a>Rigby R.A. and Stasinopoulos D.M. (2005). Generalized additive models for location, scale and shape,(with discussion), Appl. Statist., 54, part 3, pp 507-554.</span>
+<span id="cb27-1324"><a href="#cb27-1324" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb27-1325"><a href="#cb27-1325" aria-hidden="true" tabindex="-1"></a>Schloerke B, Cook D, Larmarange J, Briatte F, Marbach M, Thoen E, Elberg A, Crowley J (2025). *GGally: Extension to 'ggplot2'*. doi:10.32614/CRAN.package.GGally <span class="ot">&lt;https://doi.org/10.32614/CRAN.package.GGally&gt;</span>, R package version 2.4.0, <span class="ot">&lt;https://CRAN.R-project.org/package=GGally&gt;</span>.</span>
+<span id="cb27-1326"><a href="#cb27-1326" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb27-1327"><a href="#cb27-1327" aria-hidden="true" tabindex="-1"></a>Stasinopoulos M, Rigby R (2023). *gamlss.dist: Distributions for Generalized Additive Models for Location Scale and Shape*. doi:10.32614/CRAN.package.gamlss.dist <span class="ot">&lt;https://doi.org/10.32614/CRAN.package.gamlss.dist&gt;</span>, R package version 6.1-1, <span class="ot">&lt;https://CRAN.R-project.org/package=gamlss.dist&gt;</span>.</span>
+<span id="cb27-1328"><a href="#cb27-1328" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb27-1329"><a href="#cb27-1329" aria-hidden="true" tabindex="-1"></a>Wickham H, Averick M, Bryan J, Chang W, McGowan LD, François R, Grolemund G, Hayes A, Henry L, Hester J, Kuhn M, Pedersen TL, Miller E, Bache SM, Müller K, Ooms J, Robinson D, Seidel DP, Spinu V, Takahashi K, Vaughan D, Wilke C, Woo K, Yutani H (2019). “Welcome to the tidyverse.” *Journal of Open Source Software*, *4*(43), 1686. doi:10.21105/joss.01686 <span class="ot">&lt;https://doi.org/10.21105/joss.01686&gt;</span>.</span>
+<span id="cb27-1330"><a href="#cb27-1330" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb27-1331"><a href="#cb27-1331" aria-hidden="true" tabindex="-1"></a>Xie Y (2025). *knitr: A General-Purpose Package for Dynamic Report Generation in R*. R package version 1.51, <span class="ot">&lt;https://yihui.org/knitr/&gt;</span>.</span>
 <span id="cb27-1332"><a href="#cb27-1332" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb27-1333"><a href="#cb27-1333" aria-hidden="true" tabindex="-1"></a>Schloerke B, Cook D, Larmarange J, Briatte F, Marbach M, Thoen E, Elberg A,</span>
-<span id="cb27-1334"><a href="#cb27-1334" aria-hidden="true" tabindex="-1"></a>  Crowley J (2025). _GGally: Extension to 'ggplot2'_.</span>
-<span id="cb27-1335"><a href="#cb27-1335" aria-hidden="true" tabindex="-1"></a>  doi:10.32614/CRAN.package.GGally</span>
-<span id="cb27-1336"><a href="#cb27-1336" aria-hidden="true" tabindex="-1"></a>  <span class="ot">&lt;https://doi.org/10.32614/CRAN.package.GGally&gt;</span>, R package version 2.4.0,</span>
-<span id="cb27-1337"><a href="#cb27-1337" aria-hidden="true" tabindex="-1"></a>  <span class="ot">&lt;https://CRAN.R-project.org/package=GGally&gt;</span>.</span>
-<span id="cb27-1338"><a href="#cb27-1338" aria-hidden="true" tabindex="-1"></a>  </span>
-<span id="cb27-1339"><a href="#cb27-1339" aria-hidden="true" tabindex="-1"></a>Stasinopoulos M, Rigby R (2023). *gamlss.dist: Distributions for Generalized Additive Models for Location Scale and Shape*. doi:10.32614/CRAN.package.gamlss.dist <span class="ot">&lt;https://doi.org/10.32614/CRAN.package.gamlss.dist&gt;</span>, R package version 6.1-1, <span class="ot">&lt;https://CRAN.R-project.org/package=gamlss.dist&gt;</span>.</span>
-<span id="cb27-1340"><a href="#cb27-1340" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb27-1341"><a href="#cb27-1341" aria-hidden="true" tabindex="-1"></a>Wickham H, Averick M, Bryan J, Chang W, McGowan LD, François R, Grolemund G, Hayes A, Henry L, Hester J, Kuhn M, Pedersen TL, Miller E, Bache SM, Müller K, Ooms J, Robinson D, Seidel DP, Spinu V, Takahashi K, Vaughan D, Wilke C, Woo K, Yutani H (2019). “Welcome to the tidyverse.” *Journal of Open Source Software*, *4*(43), 1686. doi:10.21105/joss.01686 <span class="ot">&lt;https://doi.org/10.21105/joss.01686&gt;</span>.</span>
-<span id="cb27-1342"><a href="#cb27-1342" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb27-1343"><a href="#cb27-1343" aria-hidden="true" tabindex="-1"></a>Xie Y (2025). _knitr: A General-Purpose Package for Dynamic Report Generation</span>
-<span id="cb27-1344"><a href="#cb27-1344" aria-hidden="true" tabindex="-1"></a>  in R_. R package version 1.51, <span class="ot">&lt;https://yihui.org/knitr/&gt;</span>.</span>
-<span id="cb27-1345"><a href="#cb27-1345" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb27-1346"><a href="#cb27-1346" aria-hidden="true" tabindex="-1"></a>------------------------------------------------------------------------</span>
-<span id="cb27-1347"><a href="#cb27-1347" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb27-1348"><a href="#cb27-1348" aria-hidden="true" tabindex="-1"></a><span class="in">```{r session info}</span></span>
-<span id="cb27-1349"><a href="#cb27-1349" aria-hidden="true" tabindex="-1"></a><span class="fu">sessionInfo</span>()</span>
-<span id="cb27-1350"><a href="#cb27-1350" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
+<span id="cb27-1333"><a href="#cb27-1333" aria-hidden="true" tabindex="-1"></a>------------------------------------------------------------------------</span>
+<span id="cb27-1334"><a href="#cb27-1334" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb27-1335"><a href="#cb27-1335" aria-hidden="true" tabindex="-1"></a><span class="in">```{r session info}</span></span>
+<span id="cb27-1336"><a href="#cb27-1336" aria-hidden="true" tabindex="-1"></a><span class="fu">sessionInfo</span>()</span>
+<span id="cb27-1337"><a href="#cb27-1337" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
 </code></pre></div><button title="Copy to Clipboard" class="code-copy-button" data-in-quarto-modal=""><i class="bi"></i></button></div>
 </div></div></div></div></div>
 </div> <!-- /content -->
